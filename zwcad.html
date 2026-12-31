@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -2935,6 +2935,9 @@
           display: flex;
           flex-direction: column;
           gap: 16px;
+          width: 100%;
+          max-width: 860px;
+          margin: 0 auto;
         }
 
         .premium-accordion-item {
@@ -2956,12 +2959,14 @@
           display: flex;
           justify-content: space-between;
           align-items: center;
-          padding: 22px 24px;
+          gap: 16px;
+          padding: 20px 24px;
           background: transparent;
           border: none;
           cursor: pointer;
           font-size: 17px;
           font-weight: 600;
+          line-height: 1.45;
           color: var(--text);
           text-align: left;
           font-family: inherit;
@@ -2977,7 +2982,7 @@
           width: 24px;
           height: 24px;
           position: relative;
-          margin-left: 16px;
+          margin-left: auto;
         }
 
         .premium-accordion-icon::before,
@@ -3033,10 +3038,66 @@
         }
 
         .premium-accordion-inner {
-          padding: 0 24px 24px 24px;
+          padding: 0 24px 22px 24px;
           color: var(--text-soft);
           line-height: 1.65;
           font-size: 15px;
+        }
+
+        @media (max-width: 991px) {
+          .premium-accordion {
+            gap: 14px;
+          }
+
+          .premium-accordion-btn {
+            padding: 18px 20px;
+            font-size: 16px;
+          }
+
+          .premium-accordion-inner {
+            padding: 0 20px 20px 20px;
+            font-size: 14.5px;
+          }
+        }
+
+        @media (max-width: 640px) {
+          #faq .sec-head {
+            margin-bottom: 24px;
+          }
+
+          .premium-accordion {
+            gap: 12px;
+          }
+
+          .premium-accordion-item {
+            border-radius: 8px;
+          }
+
+          .premium-accordion-btn {
+            padding: 16px;
+            gap: 12px;
+            font-size: 15px;
+            line-height: 1.4;
+          }
+
+          .premium-accordion-icon {
+            width: 20px;
+            height: 20px;
+          }
+
+          .premium-accordion-icon::before {
+            width: 12px;
+          }
+
+          .premium-accordion-icon::after {
+            height: 12px;
+          }
+
+          .premium-accordion-inner {
+            padding: 0 16px 16px 16px;
+            font-size: 14px;
+            line-height: 1.6;
+          }
         }
 
         .footer-brand-logo {
@@ -3201,12 +3262,78 @@ footer a:hover {
           </div>
         </div>
         <div class="premium-accordion-item">
-          <button class="premium-accordion-btn">Which ZWCAD edition should I buy? <div class="premium-accordion-icon">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Which ZWCAD edition should I buy? <div class="premium-accordion-icon">
             </div></button>
           <div class="premium-accordion-content">
             <div class="premium-accordion-inner">Choose <b>Standard</b> for basic 2D drafting, <b>Professional</b> for
               3D modeling and customization, and <b>MFG</b> if you specifically need standard-part libraries, BOM
               workflows, and mechanical annotations.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Is ZWCAD easy to learn for existing AutoCAD users? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. ZWCAD offers a familiar interface, command structure, and drafting workflow similar to AutoCAD. Existing AutoCAD users can transition to ZWCAD with minimal training.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Does ZWCAD support AutoCAD commands and shortcuts? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. ZWCAD supports many commonly used AutoCAD commands, keyboard shortcuts, and aliases, helping users maintain their existing drafting workflow.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Can I use my existing AutoCAD drawings in ZWCAD? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. You can open and edit existing DWG drawings directly in ZWCAD. Your existing drawings, blocks, layers, and other supported elements can be carried into your workflow.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Does ZWCAD support LISP routines? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. ZWCAD supports AutoLISP, allowing users to automate repetitive drafting tasks and improve productivity using custom routines.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Does ZWCAD support external references (Xrefs)? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. ZWCAD supports external references, allowing users to attach and manage external drawing files within their projects without combining all drawings into one file.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Can ZWCAD handle large and complex CAD drawings? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. ZWCAD is designed to handle professional CAD drawings, including complex designs and large projects. Actual performance depends on drawing complexity and system configuration.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Does ZWCAD support PDF export and printing? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. ZWCAD allows users to publish drawings to PDF and print drawings with configurable page sizes, scales, plot styles, and layouts.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Is ZWCAD available as a network license? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. ZWCAD offers network licensing options, allowing organizations to share available licenses among multiple users within their network, subject to the purchased license configuration.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Can I upgrade my ZWCAD license to a newer version? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. Existing users can upgrade to newer ZWCAD versions through the applicable upgrade program and pricing.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Does ZWCAD support third-party CAD applications? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. ZWCAD supports various customization and development options, including LISP and APIs, helping businesses integrate existing CAD workflows and productivity tools.</div>
+          </div>
+        </div>
+        <div class="premium-accordion-item">
+          <button type="button" class="premium-accordion-btn" aria-expanded="false">Can I try ZWCAD before purchasing? <div class="premium-accordion-icon"></div></button>
+          <div class="premium-accordion-content">
+            <div class="premium-accordion-inner">Yes. You can request a ZWCAD trial license to explore its features, test your existing DWG drawings, and evaluate its suitability for your workflow before purchasing.</div>
           </div>
         </div>
       </div>
@@ -3220,13 +3347,22 @@ footer a:hover {
             // Close all others
             document.querySelectorAll('.premium-accordion-item').forEach(otherItem => {
               otherItem.classList.remove('open');
+              const otherBtn = otherItem.querySelector('.premium-accordion-btn');
+              if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
               otherItem.querySelector('.premium-accordion-content').style.maxHeight = '0px';
             });
 
             if (!isOpen) {
               item.classList.add('open');
+              button.setAttribute('aria-expanded', 'true');
               content.style.maxHeight = content.scrollHeight + 'px';
             }
+          });
+        });
+
+        window.addEventListener('resize', () => {
+          document.querySelectorAll('.premium-accordion-item.open .premium-accordion-content').forEach(content => {
+            content.style.maxHeight = content.scrollHeight + 'px';
           });
         });
       </script>
